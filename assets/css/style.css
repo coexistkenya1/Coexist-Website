@@ -81,7 +81,7 @@ section{padding:72px 0}.alt{background:var(--cream)}.dark{background:var(--char)
 .amts button{padding:26px;font:800 1.7rem Impact,"Arial Narrow",sans-serif;border:0;cursor:pointer;background:var(--cream);transition:.2s}
 .amts button:nth-child(even){background:var(--char);color:#fff}.amts button:hover{transform:translateY(-8px) scale(1.06)}.amts button.sel{background:var(--red);color:#fff}
 .album{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px;max-width:1240px;margin:0 auto;padding:0 20px}
-.album .tile{min-height:0;padding:0}.album .tile:nth-child(1){grid-column:span 2;grid-row:span 2}.album .tile:nth-child(4){grid-column:span 2}
+.album .tile{min-height:0;padding:0}.album .tile:nth-child(1){grid-column:span 2;grid-row:span 2}.album .tile:nth-child(4),.album .tile:nth-child(9){grid-column:span 2}.album{grid-auto-flow:dense}
 .album .tile:nth-child(n){background:var(--char)}
 .lb{position:fixed;inset:0;background:#000e;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
 .lb.on{display:flex}.lb img{max-height:88vh;max-width:94vw;box-shadow:0 0 0 6px #fff}.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-weight:700}
@@ -91,7 +91,7 @@ footer img{height:110px;width:auto;margin-bottom:14px}
 .ph-note{font-size:.85rem;opacity:.8}
 @media(max-width:900px){.split,footer .cols,.hero .grid,.memorial{grid-template-columns:1fr}.tile{min-height:360px}.album{grid-template-columns:1fr 1fr}.album .tile:nth-child(1){grid-column:span 2}
 .menu{display:block}nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;border-bottom:5px solid var(--red)}nav.open ul{display:flex}.dd{display:flex;position:static;box-shadow:none;border:0;padding-left:16px}.amts{grid-template-columns:1fr 1fr}.hero-main{padding:50px 28px;min-height:420px}}
-.album .tile:nth-child(4) img{object-position:50% 6%}.album .tile:nth-child(7){grid-column:span 2}
+.album .tile img[src*="dadaab"]{object-position:50% 6%}
 /* ===== v3: plain tiles, red #720000 / black #1c1c1f, no graphics ===== */
 :root{--red:#720000;--bright:#720000;--deep:#720000;--char:#1c1c1f;--ink:#1c1c1f}
 .tile .deco,.stripe,.hero-main:before{display:none!important}
