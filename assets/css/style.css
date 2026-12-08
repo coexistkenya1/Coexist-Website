@@ -148,3 +148,4 @@ h1,h2,h3,.big{font-family:Georgia,"Times New Roman",serif;text-transform:none;le
 .tile.bg:hover .bgimg,.tile.bg:focus-visible .bgimg{transform:scale(1.07)}
 .tile.bg:hover::after,.tile.bg:focus-visible::after{opacity:.55}
 .tile.bg h3,.tile.bg p,.tile.bg .big,.tile.bg .more{text-shadow:0 1px 14px rgba(0,0,0,.35)}
+.chip{font-family:Georgia,"Times New Roman",serif;text-transform:none;font-weight:700;font-size:1.05rem;letter-spacing:-.005em;padding:6px 18px;-webkit-font-smoothing:antialiased}
