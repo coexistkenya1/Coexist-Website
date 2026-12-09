@@ -157,3 +157,8 @@ h1,h2,h3,.big{font-family:Georgia,"Times New Roman",serif;text-transform:none;le
 .dd .ddh{display:block;padding:12px 18px 6px;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#777;border-bottom:1px solid var(--line);background:var(--cream)}
 .badge.prop{background:#1c1c1f;color:#fff}
 .dd{max-height:72vh;overflow-y:auto}
+
+/* ===== Poppins for body, nav, buttons and labels (delete this block to revert) ===== */
+body,button,input,select,textarea,nav,.btn,.sub,.role,.badge,.more,.dd a,footer{font-family:Poppins,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+body{font-size:16px;line-height:1.7}
+nav a,.btn{letter-spacing:.04em}
