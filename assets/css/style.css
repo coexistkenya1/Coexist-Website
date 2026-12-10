@@ -162,3 +162,5 @@ h1,h2,h3,.big{font-family:Georgia,"Times New Roman",serif;text-transform:none;le
 body,button,input,select,textarea,nav,.btn,.sub,.role,.badge,.more,.dd a,footer{font-family:Poppins,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
 body{font-size:16px;line-height:1.7}
 nav a,.btn{letter-spacing:.04em}
+
+footer .cn{font-weight:600;opacity:.85}
